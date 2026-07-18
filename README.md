@@ -12,6 +12,7 @@ A simple, premium-looking single-page web app to track daily cab/taxi trips (Ube
 - Export daily summary as a PDF
 - Data saved locally in the browser (LocalStorage) — no backend/server needed
 - Clean, mobile-first UI built with Tailwind CSS and Font Awesome icons
+- 📲 **Installable as a PWA** — add it to your home screen / desktop like a native app, with offline support
 
 ## 🚀 Getting Started
 
@@ -40,11 +41,25 @@ No installation or build step required — it's a single static HTML file.
 
 ```
 cab-trip-tracker/
-├── index.html      # Main app (UI + logic)
+├── index.html       # Main app (UI + logic)
+├── manifest.json    # PWA manifest (name, icons, theme)
+├── sw.js            # Service worker (offline caching)
+├── icon-192.png     # App icon (192x192)
+├── icon-512.png     # App icon (512x512)
 ├── README.md        # Project documentation
-├── LICENSE           # MIT License
+├── LICENSE          # MIT License
 └── .gitignore
 ```
+
+## 📲 Installing as an App
+
+Once deployed (e.g. via GitHub Pages) over **HTTPS**, the app becomes installable:
+
+- **Android (Chrome):** Tap the ⋮ menu → "Add to Home screen" / "Install app"
+- **Desktop (Chrome/Edge):** Click the install icon (⊕) in the address bar
+- **iOS (Safari):** Tap Share → "Add to Home Screen"
+
+> Note: Install prompts only work over HTTPS (GitHub Pages provides this automatically) — it will **not** work when opening `index.html` directly from local disk.
 
 ## 📸 How It Works
 
